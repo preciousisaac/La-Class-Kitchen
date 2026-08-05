@@ -3,11 +3,12 @@ import gsap from 'gsap'
 import { Phone } from 'lucide-react'
 
 const heroImages = [
-  '/images/hero-food-nigeria-4.jpg',
-  '/images/hero-food-nigeria-3.png',
   '/images/hero-food-nigeria-2.png',
+  '/images/Jollof Rice Meal-img.png',
+  '/images/hero-food-nigeria-3.png',
   '/images/hero-food-nigeria-1.png',
-  '/images/Afang-Swallow-Fufu.png',
+  '/images/Jollof-Spaghetti-1.jpeg',
+  '/images/menu-efo-riro.jpg',
 ]
 
 export default function Hero() {

@@ -96,7 +96,7 @@ export default function About() {
           <div ref={imageRef}>
             <div className="rounded-[10px] overflow-hidden shadow-image">
               <img
-                src="/images/about-kitchen.jpg"
+                src="/images/about-img.jpg"
                 alt="La-Class Kitchen cooking environment"
                 className="w-full aspect-[4/3] object-cover"
               />

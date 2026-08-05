@@ -39,7 +39,7 @@ const menuItems = [
     name: 'Suya Platter',
     desc: 'Grilled spicy beef skewers with onions, tomatoes, and peppers.',
     price: '₦3,500',
-    image: '/images/menu-suya.jpg',
+    image: '/images/spicy-suya.jpg',
   },
   {
     name: 'Ofada Rice & Sauce',

@@ -5,13 +5,13 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 const galleryImages = [
-  { src: '/images/j.png', caption: 'JOLLOF RICE' },
-  { src: '/images/Fresh-Ingredients-2.jpg', caption: 'FRESH INGREDIENTS' },
+  { src: '/images/jollof-rice.png', caption: 'JOLLOF RICE' },
+  { src: '/images/Fresh-Ingredients-1.jpg', caption: 'FRESH INGREDIENTS' },
   { src: '/images/Okro-Okra-soup-Catering.png', caption: 'OKRO SOUP' },
   { src: '/images/yummy-spicy-fried-plaintains-1.png', caption: 'YUMMY SPICY FRIED PLAINTAINS' },
    { src: '/images/Vegetable-Soup.png', caption: 'VEGETABLE-SOUP & SWALLOW' },
-   { src: '/images/menu-fried-rice.jpg', caption: 'FRIED RICE' },
-  { src: '/images/gallery-kitchen.jpg', caption: 'OUR KITCHEN' },
+   { src: '/images/Jollof-Spaghetti-2.jpg', caption: 'JOLLOF SPAGHETTI' },
+  { src: '/images/about-kitchen.jpg', caption: 'OUR KITCHEN' },
 ]
 
 export default function Gallery() {
